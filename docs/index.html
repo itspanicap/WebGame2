@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Honey Hop</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><link rel="icon" href="data:,"><title>Honey Hop</title>
 <style>
 @font-face{font-family:n;src:url(font.woff2)}*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 body{margin:0;overflow:hidden;background:#a4da68;color:#322347;font:900 min(2.35vh,2.15vw) n,sans-serif;--paper:#fff9e9;--edge:max(1em,env(safe-area-inset-top))}
@@ -28,13 +28,58 @@ nav button{width:8.5em;height:3.65em;gap:.28em;text-align:left}nav i{font-size:1
 @media(max-height:450px) and (orientation:landscape){body{font-size:3.25vh}}
 #rush{position:absolute;left:1.15em;top:calc(var(--edge) + 7.6em);background:#ffe674;padding:.4em .65em;border-radius:.85em;font-size:.85em}#rush em{background:#ff6042}
 @media(max-aspect-ratio:1/1){#rush{top:calc(var(--edge) + 8.4em)}#magnet{top:calc(var(--edge) + 9.9em)}}
-</style>
+body{font-size:min(2.32vh,2.02vw);--paper:#fffdf1;--ink:#37213e;--edge:max(.9em,env(safe-area-inset-top));color:var(--ink)}
+button,section,aside,#hint,#toast{border:.145em solid var(--ink);box-shadow:0 .15em 0 #39213d4d,0 .25em .72em #3b264427}
+section,aside{border-radius:2em;padding:.08em .86em .08em .15em;gap:.16em;min-width:6em;justify-content:flex-start}
+aside{background:#fcf9ff}
+aside div{min-width:3.65em;text-align:center}
+#sound{border-radius:50%}
+#travel{position:absolute;top:var(--edge);left:50%;translate:-50% 0;gap:.65em;border-radius:1.32em;padding:.27em 1.02em .27em .3em;text-align:left}
+#travel>div{min-width:8.6em}
+#travel b{font-size:1.14em}#travel small{color:#77465d;font-size:.77em}
+#travel.cleared{background:#ffed81;animation:glow 1s alternate infinite}
+@keyframes glow{to{box-shadow:0 0 1.2em #ffff7e}}
+.painting{display:block;background:url(worlds.webp) 0 0/200% 200%;width:3.16em;height:3.16em;border-radius:1em;position:relative}
+.p1{background-position:100% 0}.p2{background-position:0 100%}.p3{background-position:100% 100%}
+#travel .painting:after{content:'MAP';position:absolute;bottom:-.13em;left:50%;translate:-50% 0;line-height:1.35;font-size:.67em;color:white;background:#452c50;padding:0 .6em;border-radius:.6em;letter-spacing:.05em}
+#guide{position:absolute;right:4.37em;top:var(--edge);border-radius:2em;gap:.28em;background:#fff7cf;padding:.08em .82em .08em .14em}#guide b{font-size:.85em}
+nav{gap:.73em}nav button{width:8.97em;height:3.8em;border-radius:1.25em;justify-content:flex-start;padding:.24em .51em;gap:.42em}
+nav i{font-size:1.21em;border-radius:1em;background-color:#ffdf80}
+#pack i{background-color:#93e6dc}#merge i{background-color:#e8ceff}
+nav b{font-size:1.07em}nav small{font-size:.755em;white-space:nowrap;color:#77516c}
+nav button.ready{background:#ffe977}
+#hint{background:#392340ec;border-color:#fff8d2;letter-spacing:.005em;font-size:.9em;bottom:6.5em}
+#toast{top:20%}
+#map{position:absolute;inset:0;background:#261d3c94;display:grid;place-items:center;pointer-events:auto;backdrop-filter:blur(5px)}
+#panel{background:var(--paper);padding:1.28em;border-radius:1.68em;text-align:center;border:.18em solid var(--ink);position:relative;animation:pop .3s}
+h1{margin:0;font-size:1.76em}p{margin:.12em auto 1.25em;color:#7f5875;font-size:.86em}
+#close{position:absolute;top:.94em;right:.94em;height:2.36em;width:2.36em;background:#ffdf71}
+#cards{display:grid;grid-template-columns:repeat(4,10.65em);gap:.8em}
+#cards button{flex-direction:column;padding:.37em .37em .62em;gap:.32em}
+#cards .selected{background:#ffeb9a}
+#cards .painting{width:100%;height:auto;aspect-ratio:1;border-radius:.68em}
+#cards strong{font-size:.85em;color:white;border-radius:1em;padding:.24em 1.3em;background:#503765}
+#cards button:disabled{filter:saturate(.38);cursor:default}
+#cards button:disabled .painting{filter:brightness(.7)}
+#cards button:disabled strong{background:#907c91}
+@media(max-aspect-ratio:1/1){
+body{font-size:3.25vw}
+#guide{top:calc(var(--edge) + 3.95em);right:1em;padding:.04em .56em .04em .08em}#guide b{font-size:.77em}#guide i{font-size:.88em}
+#travel{left:52%;padding-right:.71em}#travel b{font-size:1.05em}
+#travel>div{min-width:7.3em}#boost{top:calc(var(--edge) + 8em)}#magnet{top:calc(var(--edge) + 14.3em)}
+#cards{grid-template-columns:repeat(2,11em)}#panel{font-size:min(3.55vw,2.44vh)}
+nav{gap:.49em}nav button{width:9.26em;height:4.2em}
+#hint{bottom:6.94em}
+}
+@media(min-aspect-ratio:1/1) and (max-aspect-ratio:1.24/1){#guide{font-size:.9em;right:4.75em}}
+@media(min-aspect-ratio:2/1),(max-height:450px) and (orientation:landscape){body{font-size:3vh}#panel{font-size:.96em}}
+nav b{white-space:nowrap;font-size:1em}#close{width:3.7em}nav button{gap:.28em}#hint{padding:.35em .94em}#panel p{max-width:85%}</style>
 <script>window.platformReady=new Promise(resolve=>{let src='';if(!src)return resolve();let s=document.createElement('script');s.src=src;s.onload=async()=>{try{if(window.bridge){await bridge.initialize();resolve(bridge)}else{await CrazyGames.SDK.init();resolve(CrazyGames.SDK)}}catch{resolve()}};s.onerror=()=>resolve();document.head.append(s)})</script>
 <body><div id="load"><i style="background-position:50% 0"></i>Honey Hop</div>
 <main hidden><section><i></i><strong id="cash"></strong></section><aside><i data-i="8"></i><div><b id="bag"></b><u><em id="fill"></em></u></div></aside>
-<div id="rush" hidden><b></b><u><em></em></u></div><article><i data-i="2"></i><div><small id="zone"></small><b id="task"></b><u><em id="progress"></em></u></div></article>
-<button id="sound" aria-label="Toggle sound"><i data-i="4"></i></button>
+<div id="rush" hidden><b></b><u><em></em></u></div><button id="travel"><span class="painting"></span><div><b id="zone"></b><small id="task"></small><u><em id="progress"></em></u></div></button>
+<button id="guide"><i data-i="1"></i><b>Find bees</b></button><button id="sound" aria-label="Toggle sound"><i data-i="4"></i></button>
 <button id="boost" hidden><i data-i="5"></i><small>VIDEO</small><b>2× 60s</b></button>
-<button id="magnet" hidden><i data-i="6"></i><small>VIDEO · 60s</small><b>Magnet</b></button><nav><button id="hire"><i data-i="1"></i><div><b>Bee</b><small></small></div></button><button id="merge"><i data-i="3"></i><div><b>Merge</b><small></small></div></button><button id="pack"><i data-i="8"></i><div><b>Bag</b><small></small></div></button></nav>
-<div id="hint">Drag to fly through flowers</div><div id="toast" hidden></div><div id="pad" hidden><span></span></div></main>
-<script defer src="game.js"></script></body></html>
+<button id="magnet" hidden><i data-i="6"></i><small>VIDEO · 60s</small><b>Magnet</b></button><nav><button id="hire"><i data-i="1"></i><div><b>Hire bee</b><small></small></div></button><button id="merge"><i data-i="3"></i><div><b>Merge</b><small></small></div></button><button id="pack"><i data-i="8"></i><div><b>Bag +8</b><small></small></div></button></nav>
+<div id="hint">Drag to fly through flowers</div><div id="toast" hidden></div><div id="pad" hidden><span></span></div><div id="map" hidden><div id="panel"><h1>Island map</h1><p>Deliver nectar and find 3 bees on each island</p><button id="close">Back</button><div id="cards"></div></div></div></main>
+<script defer src="game.js?v=2"></script></body></html>
